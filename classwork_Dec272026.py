@@ -30,6 +30,10 @@
 
 # kebab-case (not valid in Python variable names)
 
+# Commenting
+# Shorcut for commenting code in VS Code: Ctrl + / 0r Ctrl + K + C
+# Sortcut for uncommenting code in VS Code: Ctrl + / 0r Ctrl + K + U
+
 # Conditional Statements
 # If-Else Statement
 
